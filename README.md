@@ -1,3 +1,5 @@
+Revenue and Profit Analysis 
+
 Scenario 
 -	A beverage retailer who sells multiple beverage brands across several regions in the US wants to understand their business performance, identify growth opportunities, monitor profitability and make data-driven business decisions.
 
